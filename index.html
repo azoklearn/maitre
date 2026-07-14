@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lemaître Pâtissier — Pâtisseries artisanales sur les marchés du Val de Loire</title>
+  <meta name="description" content="Pâtisseries faites maison, moins sucrées et pleines de goût. Retrouvez Thomas Lemaître et son camion bleu sur les marchés de Chinon, Thouars, Saumur et Langeais.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lemaître Pâtissier — Pâtisseries artisanales">
+  <meta property="og:description" content="Retrouver le goût du produit, pas celui du sucre. Sur les marchés de Chinon, Thouars, Saumur et Langeais.">
+  <meta property="og:image" content="https://azoklearn.github.io/maitre/assets/snickers.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="theme-color" content="#0E2148">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Kaushan+Script&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Lemaître Pâtissier",
+    "description": "Pâtisseries artisanales faites maison, vendues sur les marchés du Val de Loire.",
+    "telephone": "+33627694123",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Souzay-Champigny",
+      "postalCode": "49400",
+      "addressCountry": "FR"
+    },
+    "areaServed": ["Chinon", "Thouars", "Saumur", "Langeais"],
+    "servesCuisine": "Pâtisserie française",
+    "sameAs": [
+      "https://www.instagram.com/lemaitrepatisserie/",
+      "https://www.facebook.com/people/Lema%C3%AEtre-P%C3%A2tissier/61585146584626/",
+      "https://www.tiktok.com/@patisserielemaitre"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#accueil" class="nav__brand" aria-label="Lemaître Pâtissier — retour à l'accueil">
+        <svg class="nav__mark" viewBox="0 0 44 44" aria-hidden="true">
+          <circle cx="22" cy="22" r="20.5" fill="none" stroke="currentColor" stroke-width="1.2"/>
+          <text x="22" y="29" text-anchor="middle" class="nav__mark-letter">L</text>
+        </svg>
+        <span class="nav__name">
+          <strong>Lemaître&nbsp;Pâtissier</strong>
+          <small>Pâtisseries artisanales</small>
+        </span>
+      </a>
+
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="#marches">Les marchés</a>
+        <a href="#vitrine">La vitrine</a>
+        <a href="#demarche">La démarche</a>
+        <a href="#evenements">Événements</a>
+      </nav>
+
+      <a href="tel:+33627694123" class="btn btn--gold btn--nav">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z" fill="currentColor"/></svg>
+        06 27 69 41 23
+      </a>
+
+      <button class="nav__burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Menu mobile ===== -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Navigation mobile">
+      <a href="#marches"><em>01</em> Les marchés</a>
+      <a href="#vitrine"><em>02</em> La vitrine</a>
+      <a href="#demarche"><em>03</em> La démarche</a>
+      <a href="#evenements"><em>04</em> Événements</a>
+      <a href="#contact"><em>05</em> Contact</a>
+    </nav>
+    <a href="tel:+33627694123" class="btn btn--gold">Appeler Thomas · 06 27 69 41 23</a>
+    <div class="mobile-menu__foot">
+      <span class="script-sm">Au plaisir de vous régaler&nbsp;!</span>
+    </div>
+  </div>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="accueil">
+    <div class="hero__photo" aria-hidden="true"></div>
+    <div class="hero__grain" aria-hidden="true"></div>
+
+    <svg class="hero__spark hero__spark--1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 6.5 5.5 11 12 12-6.5 1-11 5.5-12 12-1-6.5-5.5-11-12-12C6.5 11 11 6.5 12 0Z"/></svg>
+    <svg class="hero__spark hero__spark--2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 6.5 5.5 11 12 12-6.5 1-11 5.5-12 12-1-6.5-5.5-11-12-12C6.5 11 11 6.5 12 0Z"/></svg>
+    <svg class="hero__spark hero__spark--3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 6.5 5.5 11 12 12-6.5 1-11 5.5-12 12-1-6.5-5.5-11-12-12C6.5 11 11 6.5 12 0Z"/></svg>
+
+    <div class="hero__inner">
+      <p class="hero__kicker anim" style="--d:.05s">
+        <span class="hero__kicker-line"></span>
+        Pâtisseries artisanales · Val de Loire
+      </p>
+
+      <h1 class="hero__title">
+        <span class="anim" style="--d:.15s">Retrouver le goût</span>
+        <span class="anim" style="--d:.25s">du produit,</span>
+        <span class="hero__script anim" style="--d:.4s">pas celui du sucre&nbsp;!</span>
+      </h1>
+
+      <p class="hero__lede anim" style="--d:.5s">
+        Tout est fait maison, avec l'envie de proposer une pâtisserie plus équilibrée,
+        gourmande et sincère. Retrouvez le camion bleu de <strong>Thomas Lemaître</strong>
+        sur les marchés de Chinon, Thouars, Saumur et Langeais.
+      </p>
+
+      <p class="hero__today anim" style="--d:.6s" id="heroToday">
+        <span class="hero__today-dot" aria-hidden="true"></span>
+        <span id="heroTodayText">Sur les marchés du jeudi au dimanche</span>
+      </p>
+
+      <div class="hero__cta anim" style="--d:.7s">
+        <a href="#marches" class="btn btn--gold btn--lg">
+          Trouver mon marché
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 1 1 14 0c0 4.9-7 11-7 11Zm0-8.5A2.5 2.5 0 1 0 12 7a2.5 2.5 0 0 0 0 5.5Z" fill="currentColor"/></svg>
+        </a>
+        <a href="#evenements" class="btn btn--ghost btn--lg">Commander pour un événement</a>
+      </div>
+    </div>
+
+    <a href="#marches" class="hero__scroll anim" style="--d:.9s" aria-label="Découvrir les marchés">
+      <span></span>
+    </a>
+
+    <svg class="divider divider--hero" viewBox="0 0 1440 52" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,28 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 a36,26 0 0 1 72,0 L1440,52 L0,52 Z"/>
+    </svg>
+  </section>
+
+  <!-- ===== Bandeau défilant ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Fait maison</span><i>✦</i>
+      <span>Moins de sucre, plus de goût</span><i>✦</i>
+      <span>Chinon · Thouars · Saumur · Langeais</span><i>✦</i>
+      <span>Produits de saison</span><i>✦</i>
+      <span>Fait maison</span><i>✦</i>
+      <span>Moins de sucre, plus de goût</span><i>✦</i>
+      <span>Chinon · Thouars · Saumur · Langeais</span><i>✦</i>
+      <span>Produits de saison</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ===== Les marchés ===== -->
+  <section class="markets section" id="marches">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="kicker">Où me trouver&nbsp;?</p>
+        <h2 class="section__title">
+          Retrouvez-moi
+          <span class="script-accent">sur les marchés&nbsp;!<svg class="script-underline" viewBox="0 0 220 12" aria-hidden="true"><path d="M4 8 C 60 2, 160 2, 216 7" fill="none" stroke-linecap="round"/></svg></span>
+        </h2>
+        <p class="section__sub">Quatre rendez-vous par semaine, en matinée, au cœur du Val de Loire.</p>
+      </header>
+
+      <div class="markets__grid">
+        <article class="market-card reveal" data-day="4" style="--d:.05s">
+          <div class="market-card__badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v3M17 2v3M4 9h16M6 4h12a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <p class="market-card__today" hidden>Aujourd'hui&nbsp;!</p>
+          <h3 class="market-card__day">Jeudi</h3>
+          <p class="market-card__city">Chinon</p>
+          <svg class="market-card__castle" viewBox="0 0 120 74" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path class="draw" d="M6 68 V38 l6 -6 6 6 v30"/>
+              <path class="draw" d="M6 44 h12 M9 38 v-5 M15 38 v-5"/>
+              <path class="draw" d="M18 68 V48 h22 v20"/>
+              <path class="draw" d="M22 48 v-6 h4 v6 M30 48 v-6 h4 v6"/>
+              <path class="draw" d="M40 68 V34 l8 -8 8 8 v34"/>
+              <path class="draw" d="M48 26 v-9 M48 17 l8 3 -8 3"/>
+              <path class="draw" d="M44 46 h8 M48 42 v8"/>
+              <path class="draw" d="M56 68 V50 h24 v18"/>
+              <path class="draw" d="M60 50 v-6 h4 v6 M68 50 v-6 h4 v6 M76 50 v-6 h4 v6"/>
+              <path class="draw" d="M80 68 V40 l7 -7 7 7 v28"/>
+              <path class="draw" d="M80 46 h14 M84 40 v-5 M90 40 v-5"/>
+              <path class="draw" d="M94 68 V52 h16 v16"/>
+              <path class="draw" d="M98 52 v-5 h4 v5 M106 52 v-5 h4 v5"/>
+              <path class="draw" d="M2 68 h116"/>
+            </g>
+          </svg>
+          <p class="market-card__note">Forteresse royale · bords de Vienne</p>
+        </article>
+
+        <article class="market-card reveal" data-day="5" style="--d:.12s">
+          <div class="market-card__badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v3M17 2v3M4 9h16M6 4h12a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <p class="market-card__today" hidden>Aujourd'hui&nbsp;!</p>
+          <h3 class="market-card__day">Vendredi</h3>
+          <p class="market-card__city">Thouars</p>
+          <svg class="market-card__castle" viewBox="0 0 120 74" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path class="draw" d="M14 68 V52 h18 v16"/>
+              <path class="draw" d="M14 52 l9 -8 9 8"/>
+              <path class="draw" d="M20 68 v-8 h6 v8"/>
+              <path class="draw" d="M46 68 V30 h16 v38"/>
+              <path class="draw" d="M46 30 h16 M54 30 V12 M54 12 l-6 8 M54 12 l6 8 M48 20 h12"/>
+              <path class="draw" d="M54 6 v6"/>
+              <path class="draw" d="M50 42 a4 5 0 0 1 8 0 v6 h-8 Z"/>
+              <path class="draw" d="M74 68 V50 h20 v18"/>
+              <path class="draw" d="M74 50 l10 -9 10 9"/>
+              <path class="draw" d="M80 68 v-9 h8 v9"/>
+              <path class="draw" d="M2 68 h116"/>
+            </g>
+          </svg>
+          <p class="market-card__note">Cité médiévale des Deux-Sèvres</p>
+        </article>
+
+        <article class="market-card reveal" data-day="6" style="--d:.19s">
+          <div class="market-card__badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v3M17 2v3M4 9h16M6 4h12a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <p class="market-card__today" hidden>Aujourd'hui&nbsp;!</p>
+          <h3 class="market-card__day">Samedi</h3>
+          <p class="market-card__city">Saumur</p>
+          <svg class="market-card__castle" viewBox="0 0 120 74" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path class="draw" d="M16 68 V40 h12 v28"/>
+              <path class="draw" d="M16 40 l6 -14 6 14"/>
+              <path class="draw" d="M22 26 v-8 M22 18 l7 2.5 -7 2.5"/>
+              <path class="draw" d="M28 68 V46 h20 v22"/>
+              <path class="draw" d="M32 46 v-5 h4 v5 M40 46 v-5 h4 v5"/>
+              <path class="draw" d="M48 68 V36 h14 v32"/>
+              <path class="draw" d="M48 36 l7 -16 7 16"/>
+              <path class="draw" d="M52 50 a3 4 0 0 1 6 0 v6 h-6 Z"/>
+              <path class="draw" d="M62 68 V46 h20 v22"/>
+              <path class="draw" d="M66 46 v-5 h4 v5 M74 46 v-5 h4 v5"/>
+              <path class="draw" d="M82 68 V40 h12 v28"/>
+              <path class="draw" d="M82 40 l6 -14 6 14"/>
+              <path class="draw" d="M88 26 v-8 M88 18 l7 2.5 -7 2.5"/>
+              <path class="draw" d="M2 68 h116"/>
+            </g>
+          </svg>
+          <p class="market-card__note">Perle de l'Anjou · bords de Loire</p>
+        </article>
+
+        <article class="market-card reveal" data-day="0" style="--d:.26s">
+          <div class="market-card__badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v3M17 2v3M4 9h16M6 4h12a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <p class="market-card__today" hidden>Aujourd'hui&nbsp;!</p>
+          <h3 class="market-card__day">Dimanche</h3>
+          <p class="market-card__city">Langeais</p>
+          <svg class="market-card__castle" viewBox="0 0 120 74" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path class="draw" d="M18 68 V34 a10 12 0 0 1 20 0 V68"/>
+              <path class="draw" d="M18 34 l10 -16 10 16"/>
+              <path class="draw" d="M24 46 h8 M28 42 v8"/>
+              <path class="draw" d="M38 68 V44 h44 v24"/>
+              <path class="draw" d="M42 44 v-6 h5 v6 M57 44 v-6 h5 v6 M73 44 v-6 h5 v6"/>
+              <path class="draw" d="M54 68 V54 a6 6 0 0 1 12 0 v14"/>
+              <path class="draw" d="M82 68 V34 a10 12 0 0 1 20 0 V68"/>
+              <path class="draw" d="M82 34 l10 -16 10 16"/>
+              <path class="draw" d="M88 46 h8 M92 42 v8"/>
+              <path class="draw" d="M2 68 h116"/>
+            </g>
+          </svg>
+          <p class="market-card__note">Château du mariage royal · Touraine</p>
+        </article>
+      </div>
+
+      <div class="markets__foot reveal">
+        <p>Un doute, une envie particulière&nbsp;? L'actualité du camion est publiée en temps réel sur Instagram.</p>
+        <a href="https://www.instagram.com/lemaitrepatisserie/" target="_blank" rel="noopener" class="link-arrow">
+          Suivre @lemaitrepatisserie
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== La vitrine ===== -->
+  <section class="showcase section" id="vitrine">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="kicker">La vitrine</p>
+        <h2 class="section__title">
+          Des classiques,
+          <span class="script-accent">revisités avec justesse<svg class="script-underline" viewBox="0 0 220 12" aria-hidden="true"><path d="M4 8 C 60 2, 160 2, 216 7" fill="none" stroke-linecap="round"/></svg></span>
+        </h2>
+        <p class="section__sub">La vitrine change au fil des saisons et des envies — chaque semaine réserve sa surprise.</p>
+      </header>
+
+      <div class="showcase__grid">
+        <article class="pastry-card pastry-card--star reveal" style="--d:.05s">
+          <span class="pastry-card__flag">La spécialité</span>
+          <div class="pastry-card__icon">
+            <svg viewBox="0 0 96 72" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 58 h68 l-6 8 H20 Z"/>
+                <path d="M18 58 V40 a6 6 0 0 1 6-6 h48 a6 6 0 0 1 6 6 v18"/>
+                <path d="M18 46 h60"/>
+                <path d="M24 34 q4 -10 10 0 q4 -10 10 0 q4 -10 10 0 q4 -10 10 0 q4 -10 10 0"/>
+                <circle cx="30" cy="52" r="1.6" fill="currentColor"/>
+                <circle cx="48" cy="53" r="1.6" fill="currentColor"/>
+                <circle cx="66" cy="52" r="1.6" fill="currentColor"/>
+              </g>
+            </svg>
+          </div>
+          <h3>Le Snickers</h3>
+          <p>Une recette affinée d'année en année&nbsp;: caramel, cacahuète et chocolat, moins de sucre, plus de plaisir.</p>
+        </article>
+
+        <article class="pastry-card reveal" style="--d:.12s">
+          <div class="pastry-card__icon">
+            <svg viewBox="0 0 96 72" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M28 62 a20 16 0 0 1 40 0 Z"/>
+                <path d="M34 46 q-2 -8 6 -10 q-2 -8 8 -8 q10 0 8 8 q8 2 6 10"/>
+                <path d="M44 24 q4 -8 10 -4"/>
+                <path d="M40 54 h16 M36 58 h24"/>
+              </g>
+            </svg>
+          </div>
+          <h3>Le chou de saison</h3>
+          <p>Pâte à choux moelleuse et croustillante, crème légère et fruits du moment — tout en fraîcheur.</p>
+        </article>
+
+        <article class="pastry-card reveal" style="--d:.19s">
+          <div class="pastry-card__icon">
+            <svg viewBox="0 0 96 72" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="14" y="34" width="68" height="24" rx="12"/>
+                <path d="M20 40 q8 -6 14 0 q8 -6 14 0 q8 -6 14 0 q8 -6 14 0" />
+                <path d="M30 24 q4 -6 10 -3 M52 22 q6 -4 10 1"/>
+              </g>
+            </svg>
+          </div>
+          <h3>L'éclair café</h3>
+          <p>La pâte à choux vient sublimer une crème légère parfumée au café. Un classique tout en équilibre.</p>
+        </article>
+
+        <article class="pastry-card reveal" style="--d:.26s">
+          <div class="pastry-card__icon">
+            <svg viewBox="0 0 96 72" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 58 a32 32 0 0 1 64 0 Z"/>
+                <path d="M16 58 q4 6 8 0 q4 6 8 0 q4 6 8 0 q4 6 8 0 q4 6 8 0 q4 6 8 0 q4 6 8 0 q4 6 8 0"/>
+                <path d="M48 26 v-8 M48 18 q6 -6 12 -2"/>
+                <circle cx="38" cy="44" r="2"/>
+                <circle cx="56" cy="40" r="2"/>
+                <circle cx="48" cy="50" r="2"/>
+              </g>
+            </svg>
+          </div>
+          <h3>Les tartes &amp; entremets</h3>
+          <p>Citron, chocolat, fruits de saison… des textures travaillées et des parfums francs, jamais écœurants.</p>
+        </article>
+      </div>
+
+      <div class="showcase__banner reveal">
+        <div class="showcase__banner-photo" role="img" aria-label="Rangées de gâteaux Snickers maison à la crème"></div>
+        <div class="showcase__banner-body">
+          <span class="script-sm">Chaque matin de marché…</span>
+          <p>… la vitrine du camion se remplit de pièces préparées à la main, en petites séries. Quand c'est parti, c'est parti&nbsp;!</p>
+          <a href="#marches" class="btn btn--navy">Venir tôt, repartir gourmand</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== La démarche ===== -->
+  <section class="story" id="demarche">
+    <div class="story__card">
+      <div class="story__grid">
+        <div class="story__media reveal">
+          <div class="story__portrait">
+            <img src="assets/thomas.jpg" alt="Thomas Lemaître en veste de pâtissier, dressant un assortiment de pâtisseries" loading="lazy" width="303" height="318">
+          </div>
+          <figure class="story__clipping reveal" style="--d:.2s">
+            <img src="assets/camion.jpg" alt="Thomas Lemaître devant son camion bleu au marché de Thouars, une tarte à la main" loading="lazy" width="1148" height="718">
+            <figcaption>Le camion bleu, à Thouars — <em>Le Courrier de l'Ouest</em></figcaption>
+          </figure>
+        </div>
+
+        <div class="story__body">
+          <p class="kicker kicker--gold reveal">La démarche</p>
+          <h2 class="story__quote reveal" style="--d:.1s">
+            «&nbsp;Une pâtisserie plus équilibrée, gourmande et <em>sincère</em>.&nbsp;»
+          </h2>
+          <div class="story__text reveal" style="--d:.2s">
+            <p>
+              Pâtissier de métier, <strong>Thomas Lemaître</strong> a pris la route au printemps 2026
+              avec une conviction simple&nbsp;: on peut se faire plaisir sans excès de sucre,
+              quand le produit est bon et le geste juste.
+            </p>
+            <p>
+              Dans son atelier de Souzay-Champigny, près de Saumur, tout est fait maison&nbsp;—
+              des pâtes à choux aux glaçages. Les recettes sont retravaillées pour laisser parler
+              le fruit, le chocolat, le café… plutôt que le sucre.
+            </p>
+          </div>
+          <ul class="story__points reveal" style="--d:.3s">
+            <li><i>✦</i> 100&nbsp;% fait maison, en petites séries</li>
+            <li><i>✦</i> Teneur en sucre réduite, goût préservé</li>
+            <li><i>✦</i> Fruits et parfums au rythme des saisons</li>
+          </ul>
+          <p class="story__press reveal" style="--d:.4s">
+            <span>Vu dans</span>
+            <strong>Le Courrier de l'Ouest</strong>
+            <b>·</b>
+            <strong>Ouest-France</strong>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Témoignages ===== -->
+  <section class="voices section" id="avis">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="kicker">Ils en parlent</p>
+        <h2 class="section__title">
+          Des instants de gourmandise
+          <span class="script-accent">à partager&nbsp;!<svg class="script-underline" viewBox="0 0 220 12" aria-hidden="true"><path d="M4 8 C 60 2, 160 2, 216 7" fill="none" stroke-linecap="round"/></svg></span>
+        </h2>
+      </header>
+
+      <div class="voices__grid">
+        <blockquote class="voice-card reveal" style="--d:.05s">
+          <svg class="voice-card__heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.5 3 13 3 8.8 3 6 5.2 4 7.8 4c1.6 0 3.2.8 4.2 2.2C13 4.8 14.6 4 16.2 4 18.8 4 21 6 21 8.8c0 4.2-4 7.7-9 12.2Z" fill="currentColor"/></svg>
+          <p>«&nbsp;Un pur délice, les pâtisseries de Thomas. De belles et délicieuses créations, plaisirs assurés.&nbsp;»</p>
+          <footer>Ghislaine <span>· cliente des marchés</span></footer>
+        </blockquote>
+
+        <blockquote class="voice-card reveal" style="--d:.15s">
+          <svg class="voice-card__heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.5 3 13 3 8.8 3 6 5.2 4 7.8 4c1.6 0 3.2.8 4.2 2.2C13 4.8 14.6 4 16.2 4 18.8 4 21 6 21 8.8c0 4.2-4 7.7-9 12.2Z" fill="currentColor"/></svg>
+          <p>«&nbsp;Que de belles choses pour les papilles&nbsp;!&nbsp;»</p>
+          <footer>Romain <span>· artisan gourmand</span></footer>
+        </blockquote>
+
+        <blockquote class="voice-card reveal" style="--d:.25s">
+          <svg class="voice-card__heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.5 3 13 3 8.8 3 6 5.2 4 7.8 4c1.6 0 3.2.8 4.2 2.2C13 4.8 14.6 4 16.2 4 18.8 4 21 6 21 8.8c0 4.2-4 7.7-9 12.2Z" fill="currentColor"/></svg>
+          <p>«&nbsp;Ah mais c'est Thomas&nbsp;!! Bravo&nbsp;👏&nbsp;»</p>
+          <footer>Thibaut Ruggeri <span>· chef, Bocuse d'Or</span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Événements ===== -->
+  <section class="events" id="evenements">
+    <div class="events__card">
+      <svg class="events__spark events__spark--1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 6.5 5.5 11 12 12-6.5 1-11 5.5-12 12-1-6.5-5.5-11-12-12C6.5 11 11 6.5 12 0Z"/></svg>
+      <svg class="events__spark events__spark--2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 6.5 5.5 11 12 12-6.5 1-11 5.5-12 12-1-6.5-5.5-11-12-12C6.5 11 11 6.5 12 0Z"/></svg>
+
+      <div class="events__body">
+        <p class="kicker kicker--gold reveal">Événements &amp; commandes</p>
+        <h2 class="reveal" style="--d:.1s">
+          Un anniversaire, un mariage,
+          <span class="script-accent script-accent--light">une belle occasion&nbsp;?</span>
+        </h2>
+        <p class="events__text reveal" style="--d:.2s">
+          Gâteaux d'anniversaire, buffets sucrés, pièces sur mesure… Thomas prépare vos
+          événements avec le même soin que sa vitrine. Parlez-lui de votre projet,
+          il vous répond rapidement.
+        </p>
+        <div class="events__cta reveal" style="--d:.3s">
+          <a href="tel:+33627694123" class="btn btn--gold btn--lg">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z" fill="currentColor"/></svg>
+            06 27 69 41 23
+          </a>
+          <a href="https://www.instagram.com/lemaitrepatisserie/" target="_blank" rel="noopener" class="btn btn--ghost-light btn--lg">Écrire sur Instagram</a>
+        </div>
+        <p class="events__hint reveal" style="--d:.4s">Pensez à anticiper&nbsp;: les week-ends se remplissent vite&nbsp;!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer / Contact ===== -->
+  <footer class="footer" id="contact">
+    <svg class="footer__skyline" viewBox="0 0 1440 80" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".5">
+        <path d="M120 78 V50 l8-9 8 9 v28 M124 58h8 M660 78 V44 l10-12 10 12 v34 M664 54h12 M1210 78 V52 l8-8 8 8 v26"/>
+        <path d="M300 78 V56 h24 v22 M306 56v-6h4v6 M316 56v-6h4v6 M900 78 V54 h28 v24 M908 54v-7h5v7 M918 54v-7h5v7"/>
+        <path d="M450 78 V40 h12 v38 M450 40 l6-12 6 12 M456 22v-8 M456 14l6 2-6 2.5"/>
+        <path d="M1050 78 V48 a8 10 0 0 1 16 0 v30 M1050 48 l8-13 8 13"/>
+        <path d="M0 78 h1440"/>
+      </g>
+    </svg>
+
+    <div class="container footer__inner">
+      <div class="footer__brand reveal">
+        <p class="footer__logo">Lemaître&nbsp;Pâtissier</p>
+        <p class="script-lg">Au plaisir de vous régaler&nbsp;!</p>
+        <svg class="footer__heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 16.5 3 13 3 8.8 3 6 5.2 4 7.8 4c1.6 0 3.2.8 4.2 2.2C13 4.8 14.6 4 16.2 4 18.8 4 21 6 21 8.8c0 4.2-4 7.7-9 12.2Z" fill="currentColor"/></svg>
+      </div>
+
+      <div class="footer__cols">
+        <div class="footer__col reveal" style="--d:.05s">
+          <h3>Les marchés</h3>
+          <ul class="footer__markets">
+            <li><span>Jeudi</span><b>Chinon</b></li>
+            <li><span>Vendredi</span><b>Thouars</b></li>
+            <li><span>Samedi</span><b>Saumur</b></li>
+            <li><span>Dimanche</span><b>Langeais</b></li>
+          </ul>
+        </div>
+
+        <div class="footer__col reveal" style="--d:.1s">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="tel:+33627694123" class="footer__phone">06 27 69 41 23</a></li>
+            <li>Atelier à Souzay-Champigny (49)</li>
+            <li>Val de Loire · Anjou &amp; Touraine</li>
+          </ul>
+        </div>
+
+        <div class="footer__col reveal" style="--d:.15s">
+          <h3>Suivre le camion</h3>
+          <ul class="footer__socials">
+            <li>
+              <a href="https://www.instagram.com/lemaitrepatisserie/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Zm5 5.4A3.6 3.6 0 1 0 12 15.6 3.6 3.6 0 0 0 12 8.4Zm5.2-1.7a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+                Instagram
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/people/Lema%C3%AEtre-P%C3%A2tissier/61585146584626/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V5h-3a4 4 0 0 0-4 4v2H7v3h3v7h3v-7h3l1-3h-4V9a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                Facebook
+              </a>
+            </li>
+            <li>
+              <a href="https://www.tiktok.com/@patisserielemaitre" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4c.4 2.6 2 4.2 4.5 4.5v3c-1.7 0-3.2-.5-4.5-1.5v5.5A5.5 5.5 0 1 1 9.5 10c.3 0 .7 0 1 .1v3.2a2.5 2.5 0 1 0 1.5 2.3V4H15Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                TikTok
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__legal">
+        <p>© <span id="year">2026</span> Lemaître Pâtissier · Pâtisseries artisanales — Souzay-Champigny, Maine-et-Loire</p>
+        <p>Fait maison, avec passion et gourmandise <span aria-hidden="true">♡</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Barre mobile sticky ===== -->
+  <div class="mobile-bar" id="mobileBar" aria-hidden="true">
+    <a href="#marches" class="mobile-bar__btn mobile-bar__btn--markets">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 1 1 14 0c0 4.9-7 11-7 11Zm0-8.5A2.5 2.5 0 1 0 12 7a2.5 2.5 0 0 0 0 5.5Z" fill="currentColor"/></svg>
+      <span id="mobileBarText">Les marchés</span>
+    </a>
+    <a href="tel:+33627694123" class="mobile-bar__btn mobile-bar__btn--call">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z" fill="currentColor"/></svg>
+      Appeler
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
